@@ -1,8 +1,7 @@
 The code my be run from an Anaconda environment.  To configure it:
 
-conda create -n gbovtoGEE jupyterlab  gdal  geeadd zipfile 
+conda create -n gbovtoGEE jupyterlab zipfile 
 >activate gbovtoGEE
->pip install geeup
 
 Then start jupyter lab and open GBOVtoGEE.ipynb
 
